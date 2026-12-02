@@ -1,19 +1,3 @@
-# 蓝色星原简体汉化 / 尔安 问题反馈QQ群：1055713417（随时不在线，一群满了...）
-
-《蓝色星原：旅谣》台服、日服游戏及启动器的简体中文汉化工具，支持汉化、反虚化、还原和文件校验。
-
-> **如出现无法登录，请还原文件。本项目未进行反作弊测试，不保证后续版本兼容。**
-
-## 下载
-
-前往 [Releases](https://github.com/xiayuan0817/Azur-Promilia-Chinese-Translation-Script/releases) 下载完整汉化包：
-
-**`AzurPromilia-Localization-Full-v6.1.zip`**
-
-当前正式版本：**v6.1**。
-
-完整包包含运行脚本和替换资源，无需另行准备国服包体。
-
 **仓库源码不包含游戏替换资源，直接下载仓库 ZIP 无法完成汉化。**
 
 ## 操作方法
@@ -149,17 +133,15 @@ python build_release.py --payload <payload目录> --usage <使用说明.txt路�
 
 ## 问题反馈
 
-请在 [Issues](https://github.com/xiayuan0817/Azur-Promilia-Chinese-Translation-Script/issues) 中提供：
-
 - 台服或日服，以及游戏或启动器版本。
 - 操作选项和完整报错。
 - 对应日志，或未汉化位置的截图。
-
 
 ## 致谢
 
 - [taisiringo](https://github.com/taisiringo)：[AzurPromilia-NoFog](https://github.com/taisiringo/AzurPromilia-NoFog)，提供日服反虚化资源及相关工具（[#10](https://github.com/xiayuan0817/Azur-Promilia-Chinese-Translation-Script/pull/10)）。
 - [liuli-zzzz](https://github.com/liuli-zzzz)：[#4](https://github.com/xiayuan0817/Azur-Promilia-Chinese-Translation-Script/pull/4) 改进脚本稳定性、CRC 校验、交互及隔离测试；[#7](https://github.com/xiayuan0817/Azur-Promilia-Chinese-Translation-Script/pull/7) 提交小幅热更适配与资源分段重定位改进建议。
+- [尔安](https://github.com/xiayuan0817):原repo author。
 
 ## 许可说明
 
